@@ -1,1 +1,0 @@
-* [Topshim이 오래 걸릴 때](FAQ/topspin/topshim-too_long_time)
