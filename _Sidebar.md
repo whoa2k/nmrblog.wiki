@@ -12,6 +12,6 @@
       KAIST ChemNMR 예약웹페이지
     </summary>
     <u1>
-      <li><a href="httsp://nmrchem.kaist.ac.kr"> KAIST chemNMR facility </a> </li>
+      <li><a href="https://nmrchem.kaist.ac.kr"> KAIST chemNMR facility </a> </li>
     <u1>
   </detais>
