@@ -1,4 +1,4 @@
 자주 묻는 질문
 
-* [Topspin관련](FAQ/Topspin)
+* [Topspin관련](FAQ-Topspin)
 
