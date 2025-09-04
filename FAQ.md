@@ -4,6 +4,6 @@
       FAQ for NMR facility
     </summary>
     <u1>
-      <li><a href="FAQ-topspin"> topspin 관련 </a> </li>
+      <li><a href="FAQ-Topspin"> topspin 관련 </a> </li>
     <u1>
   </detais>
