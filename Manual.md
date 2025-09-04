@@ -19,8 +19,12 @@
       <li><a href="Manual-Bruker-multi_peak_solvent_suppression"> multipeak solvent suppression (under construction) </a> </li>
     <u5>
     <u6>
-      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR and 1H Shim (under construction) </a> </li>
+      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR and 1H Topshim (under construction) </a> </li>
     <u6>
+    <u7>
+      <li><a href="Manual-Bruker-Topshim_option"> Topshim option (under construction) </a> </li>
+    <u7>
+
 
   </details>
 
@@ -29,8 +33,11 @@
       Bruker NMR (AS400)
     </summary>
     <u1>
-      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR (under construction) </a> </li>
+      <li><a href="Manual-Bruker-IconNMR01"> Icon-NMR 사용법 (under construction) </a> </li>
     <u1>
+    <u2>
+      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR (under construction) </a> </li>
+    <u2>
   </details>
 
 
