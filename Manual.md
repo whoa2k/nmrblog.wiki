@@ -14,6 +14,7 @@
     <u3>
   </details>
 
+  <details>
     <summary>
       Bruker NMR (AS400)
     </summary>
