@@ -1,4 +1,4 @@
-<h1> 자주 묻는 질문 (FAQ) </h1>
+<h1> 자주 묻는 질문 </h1>
   <details>
     <summary>
       Bruker NMR
