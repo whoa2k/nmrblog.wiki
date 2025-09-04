@@ -4,14 +4,24 @@
       Bruker NMR (AVNEO400, AV500, AVHD400)
     </summary>
     <u1>
-      <li><a href="Manual-Bruker-1D_selective_NOE"> 1D selective NOE(under construction) </a> </li>
+      <li><a href="Manual-Bruker-Atmm"> Manual Tune (under construction) </a> </li>
     <u1>
     <u2>
-      <li><a href="Manual-Bruker-multi_peak_solvent_suppression"> multipeak solvent suppression (under construction) </a> </li>
+      <li><a href="Manual-Bruker-Shim"> Manual Shim (under construction) </a> </li>
     <u2>
     <u3>
-      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR (under construction) </a> </li>
+      <li><a href="Manual-Bruker-Lock"> Manual Lock (under construction) </a> </li>
     <u3>
+    <u4>
+      <li><a href="Manual-Bruker-1D_selective_NOE"> 1D selective NOE(under construction) </a> </li>
+    <u4>
+    <u5>
+      <li><a href="Manual-Bruker-multi_peak_solvent_suppression"> multipeak solvent suppression (under construction) </a> </li>
+    <u5>
+    <u6>
+      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR and 1H Shim (under construction) </a> </li>
+    <u6>
+
   </details>
 
   <details>
