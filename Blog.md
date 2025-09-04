@@ -1,4 +1,4 @@
-<H1>Blog</H1>
+<H1>KAIST 화학과 NMR실 이야기 </H1>
   <details>
     <summary>
       2025년
