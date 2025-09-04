@@ -14,6 +14,15 @@
     <u3>
   </details>
 
+    <summary>
+      Bruker NMR (AS400)
+    </summary>
+    <u1>
+      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR (under construction) </a> </li>
+    <u1>
+  </details>
+
+
 <details>
     <summary>
       Agilent NMR (IBS600)
