@@ -23,6 +23,6 @@
         시료 투입/제거 시 문제 
     </summary>
     <u1>
-      <li><a href="FAQ-VnmrJ_air01"> Eject버튼을 누르면 시료가 나왔다가 바로 들어갈 때(under construction)  </a> </li>
+      <li><a href="FAQ-VnmrJ_air01"> Eject버튼을 누르면 시료가 나왔다가 바로 들어갈 때  </a> </li>
     <u1>
   </details>
