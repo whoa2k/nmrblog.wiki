@@ -13,6 +13,6 @@
       Agilent NMR
     </summary>
     <u1>
-      <li><a href="FAQ-VnmrJ"> openvnmrJ 관련(under construction) </a> </li>
+      <li><a href="FAQ-VnmrJ"> VnmrJ 관련 </a> </li>
     <u1>
   </details>
