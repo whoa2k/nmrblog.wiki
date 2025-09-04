@@ -1,4 +1,4 @@
-<h1> Manual </h1>
+<h1> NMR사용 방법 </h1>
   <details>
     <summary>
       Bruker NMR (AVNEO400, AV500, AVHD400)
