@@ -29,6 +29,6 @@
       Agilent NMR (IBS600)
     </summary>
     <u1>
-      <li><a href="Manual-Agilent_1D_selective_NOE"> 1D selective NOE(under construction) </a> </li>
+      <li><a href="Manual-Agilent_gmapsys"> gradient shimming </a> </li>
     <u1>
   </details>
