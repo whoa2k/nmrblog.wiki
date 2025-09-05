@@ -31,7 +31,7 @@
       <li><a href="FAQ-InOrgChem"> 무기화학 관련 (ex> Diffusion NMR, 저온 실험 등  </a>(Not yet prepared) </li>
     <u2>
     <u3>
-      <li><a href="FAQ-QNMR"> 정량분석 관련 (ex> CO2RR, N2RR, Polymer 등)  </a>(Not yet prepared) </li>
+      <li><a href="FAQ-QNMR"> 정량분석 관련 (ex> CO2RR, N2RR, Polymer 등)  </a>
     <u3>
     <u4>
       <li><a href="FAQ-Battery"> 정량분석 관련 (ex> heteronuclei, DOSY, HOESY 등)  </a>(Not yet prepared) </li>
