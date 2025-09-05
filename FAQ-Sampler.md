@@ -1,4 +1,4 @@
-* 현상 : autosampler에 빨간 불이 들어와 있을 때 
+# * 현상 : autosampler에 빨간 불이 들어와 있을 때 
 <img width="253" height="209" alt="image" src="https://github.com/user-attachments/assets/9d5cf71f-51ad-4554-9828-4efcbbcafa1c" />
 
 - 원인 1 : 빨간 스위치가 눌렸을 때 <br>
@@ -24,12 +24,12 @@
 - 녹색불이 들어오지 않고 빨간 불이 들어오면 다른 문제이니 NMR 관리자에게 연락할 것 <br>
 
 ___________________________________________________________
-* 현상 : 시료가 autosampler 안으로 떨어졌을 때 <br>
+# * 현상 : 시료가 autosampler 안으로 떨어졌을 때 <br>
 - 원인 : spinner를 사용하지 않고 autosampler에 투입 <br>
 - 대책 : NMR 관리자에게 연락. 사용자가 임의로 sampler 해체하지 말 것. <br>
 
 ___________________________________________________________
-* 현상 : 시료가 autosampler 상단에서 걸렸을 때 <br>
+# * 현상 : 시료가 autosampler 상단에서 걸렸을 때 <br>
 - 원인 1: Depth를 잘못 조정되어, spinner하단에 노출된 nmr tube의 길이가 너무 길 때 <br>
 : 이 경우에는 시료가 투입구 상단에서 NMR magnet으로 가는 slide에서 멈추어 있음 <br>
 - 대책 : NMR 관리자에게 연락. (임의로 조작시 시료 파손 우려)<br>
