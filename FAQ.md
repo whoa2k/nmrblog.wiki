@@ -20,6 +20,16 @@
     <u1>
   </details>
 
+  <details>
+    <summary>
+      NMR분석프로그램 관련 
+    </summary>
+    <u1>
+      <li><a href="FAQ-Mnova"> Mestrenova 관련 </a> </li>
+    <u1>
+  </details>
+
+
  <details>
     <summary>
       실험관련
