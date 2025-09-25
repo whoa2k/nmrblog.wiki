@@ -35,9 +35,6 @@
     <u1>
       <li><a href="Manual-Bruker-IconNMR01"> Icon-NMR 사용법 (under construction) </a> </li>
     <u1>
-    <u2>
-      <li><a href="Manual-Bruker-NoD_NMR"> No-D NMR (under construction) </a> </li>
-    <u2>
   </details>
 
 
