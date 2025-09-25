@@ -25,4 +25,5 @@
 * 대책 : 수동으로 tune을 조정해야 함. (atma 금지) <br><br>
 
 ________________________
- 수동으로 tune 조정하는 방법은 NMR manager에게 문의 <br>
+ 수동으로 tune 조정하는 방법은 아래링크 또는 NMR manager에게 문의 <br>
+<a href="Manual-Bruker-Atmm"> Manual Tune</a> 
