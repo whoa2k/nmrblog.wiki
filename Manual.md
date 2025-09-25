@@ -4,7 +4,7 @@
       Bruker NMR (AVNEO400, AV500, AVHD400)
     </summary>
     <u1>
-      <li><a href="Manual-Bruker-Atmm"> Manual Tune (under construction) </a> </li>
+      <li><a href="Manual-Bruker-Atmm"> Manual Tune</a> </li>
     <u1>
     <u2>
       <li><a href="Manual-Bruker-Shim"> Manual Shim (under construction) </a> </li>
