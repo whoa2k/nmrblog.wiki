@@ -24,6 +24,9 @@
     <u7>
       <li><a href="Manual-Bruker-Topshim_option"> Topshim option (under construction) </a> </li>
     <u7>
+    <u8>
+      <li><a href="Manual-Bruker-Erectic2"> PULCON(Erectic2)사용방법 (under construction) </a> </li>
+    <u8>
 
 
   </details>
