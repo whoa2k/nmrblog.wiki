@@ -49,3 +49,12 @@
       <li><a href="Manual-Agilent_gmapsys"> gradient shimming </a> </li>
     <u1>
   </details>
+
+<details>
+    <summary>
+      Mestrenova
+    </summary>
+    <u1>
+      <li><a href="Manual-Mestrenova"> CSV export </a> </li>
+    <u1>
+  </details>
